@@ -33,4 +33,4 @@ C#, Windows Forms, .NET Framework 4.6.1, Newtonsoft.Json; OpenWeatherMap API (we
 
 ## Status
 
-This is a learning project from 2018 and is no longer maintained. The API keys in the code are old free keys from 2018. To run the app today, put your own OpenWeatherMap and ipstack keys in `Presenter/WeatherPresenter.cs`. Translation does not work because Yandex Translate API v1.5 has been shut down.
+This is a learning project from 2018 and is no longer maintained. The API keys have been removed from the code. To run the app today, put your own OpenWeatherMap and ipstack keys in place of `YOUR_OPENWEATHERMAP_KEY` and `YOUR_IPSTACK_KEY` in `Presenter/WeatherPresenter.cs`. Translation does not work because Yandex Translate API v1.5 has been shut down.
